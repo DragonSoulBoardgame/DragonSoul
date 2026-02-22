@@ -1,0 +1,980 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Default Local Group
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Default Local Group
+  m_GUID: f2f43143a1ad1caec9dbbc0319220faa
+  m_SerializeEntries:
+  - m_GUID: 007878ca35d6ad3678bb115d91bda5a4
+    m_Address: BattalionBlue5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 01ba32f5cf3366837ad87ac90a779c45
+    m_Address: GameSkinAtlas
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 03df6604a387ff1fcbdc2121d6759c6f
+    m_Address: CardsSkinAtlas
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0894854abbb265117a39ed17d9731e57
+    m_Address: Swordsman0
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0911efc27cc6dec7dbd2d5a2f685a51a
+    m_Address: Swordsman3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0b9e5138fb1b2244da4479efeb63e919
+    m_Address: DragonBoneyard01
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0c7fe8931e088bdfcaddfdd1dd369ecc
+    m_Address: Grass09
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0d4e22d4f798d0c739d4c505f23ebadc
+    m_Address: BattalionBlue1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0fdbff7a79b3a49c8994b8b5fe647adf
+    m_Address: BattalionTokenGold3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 107a74e3ed69acb0bb8d88c72d9845d5
+    m_Address: Grass00
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 10fbe776feefcf848a220e5f7c651769
+    m_Address: CastleGoldUncontested
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 11a5590a54d28fcc9948edb5139feff3
+    m_Address: BattalionTokenRed5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1264dd9cf9efd1d24b61e71d9840944d
+    m_Address: BattalionGreen4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 145a11a48741b85168a545835c1b5700
+    m_Address: BattalionGreen6
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 191a381df36c2cdd88617cf9f7c2fd4d
+    m_Address: Forest10
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 19d268d312a3dc1c6abfa3990a9633e6
+    m_Address: CastleBlueContested
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d26305a11e04a450aa3c23ab8ef2a2f
+    m_Address: Forest12
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d2b0c697c80edf6fa63ec406f4c4a8f
+    m_Address: Grass07
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1dfb5e5bc75bf338e83bf2503a6ce1fd
+    m_Address: Forest15
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f0a34953da89fce582556e396d2bd50
+    m_Address: DragonGreen
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2037a666db02df514b8480a1cc700fe9
+    m_Address: Archer3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2384b3ed54e56758a93f0ae6fb1a1546
+    m_Address: Grass02
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 25b25d26b19016acaba3ec48aad35417
+    m_Address: CastleBlueUncontested
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2831c510326caa520a4c9afec78d9dc7
+    m_Address: BattalionTokenRed3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2a599229f41c5fc76a5f20918a422d65
+    m_Address: BattalionTokenBlue3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2fa2f84606fcf00ff84afb85f772a6b1
+    m_Address: BattalionTokenGreen5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2fb6f11d42e0e75428b96966d9519237
+    m_Address: DragonGold
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30e3c3ca8fc78694a979e2fbfea399b8
+    m_Address: Knight1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30ec99910058c008ab2a889b82a73ee1
+    m_Address: BattalionGreen3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 34f031cb53e04a72ea9c87260126a1ba
+    m_Address: SoulStone3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 375873ba060a3375a9d042f05d5a4f11
+    m_Address: Archer4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 37b75e2c3f3ac55bf80d26045a4d925c
+    m_Address: Swordsman2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ca0287b554df6900beb24dea2a90ca5
+    m_Address: Background
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3f073e7d70a68de26b1afe925e85ec7e
+    m_Address: Forest19
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3fc3d436f547130ccb6ec1b572317cf2
+    m_Address: Spearman1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 404fdb6deda1cc920a2f0334fc6d1aee
+    m_Address: BattalionTokenGold6
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4068280824ff2c39282b17be24220e4b
+    m_Address: Archer1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 41da20eab56903bcdb65b7c353fbabec
+    m_Address: BattalionGold6
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 41edf1184857d03da941e8361b49a9f9
+    m_Address: Edge0
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 43731d0eb4d0d40bcb00e5f3ef7f1486
+    m_Address: CastleRedUncontested
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 43f0ffbbe85448547899c6ab35b39863
+    m_Address: Grass13
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4551aedbf14e41cec9164e8a8b99fa8c
+    m_Address: DragonBoneyard09
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4ef190c42f449a83db4869af28b652f1
+    m_Address: Forest13
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 542ec933f50078fd689561e6f523dc1c
+    m_Address: BattalionRed2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54fa4fd786f786a6d918d99a1ed277ad
+    m_Address: Swordsman4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 55f288882b875aa558d1004594480339
+    m_Address: BattalionTokenBlue4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56c6400c1c810304da17753fa4b46ee7
+    m_Address: Forest17
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 573096c59964c8756aa40657b9b712a2
+    m_Address: Forest23
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5854ec89200cc958e8aeb7485b49d80c
+    m_Address: SoulStone1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 586aff60a96350ccd9ab263e9e17c075
+    m_Address: Knight0
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 59b194d328f9167bd939a3b61bd86da1
+    m_Address: Forest07
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 59b612ad5f8704bf19fda31fd5597341
+    m_Address: BattalionRed6
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 59fad0862b5a1444f9b22d133f49bcbc
+    m_Address: Edge1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5b511f0ed103507dab31c8f9544fbc3d
+    m_Address: Grass12
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5dae57add34b57a67b1f6e231e668fea
+    m_Address: BattalionBlue6
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6010c1a86638b898caba1aa2bf2a82d4
+    m_Address: Grass18
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 615239b19b7680c30a1284c5f5bcddaa
+    m_Address: BattalionTokenRed1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 62b72bd662b375599aa5e7fdb45e0eca
+    m_Address: BattalionTokenBlue6
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 66418fd9422401ee2811b3f41ea339df
+    m_Address: BattalionTokenRed4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 68dc8e92c6823083488e63db7540ac5b
+    m_Address: BattalionRed5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6947de7af7573ef329a332e37439479f
+    m_Address: BattalionTokenGold4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6a1fd974c7837793f9d4eb14510bcb86
+    m_Address: Forest16
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6c7a5bad1447e0e6cb4c556c03df455d
+    m_Address: Edge2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6d2582e5ba34b0101b80a7b355c0992c
+    m_Address: Grass01
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6eaee81bf82985499bf41e581d03ec62
+    m_Address: CastleRedContested
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 70139b5981bce8985bd484fac4a70d9e
+    m_Address: BattalionTokenBlue1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 708c66b2e371306c99af3b29a519f270
+    m_Address: Forest20
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7272987ca73ccea8b8a34f019ca52adb
+    m_Address: BattalionRed1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 729075f8e5b65888994f61c296914645
+    m_Address: Spearman0
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7664cf8f1f40a39129e2be44972c441e
+    m_Address: Knight4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77db7928c4a911bbfb002c8513772bfd
+    m_Address: Grass11
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 780f4e82d8f6ea759b700fa4b0ab33e0
+    m_Address: BattalionTokenRed2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 791a574800c26ae4ebf3053d0e9e3a94
+    m_Address: Grass23
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 799ce638322754de69a08bacc5334cd2
+    m_Address: BattalionTokenRed7
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7b7626d9ac2945d549e52c51dbbf2395
+    m_Address: Forest18
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7ffff971ee5738ce8939f2a9d7547a3d
+    m_Address: BattalionTokenGold7
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 81f783401d1c5d0ce98c51c384ec8f06
+    m_Address: BattalionTokenGold2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8239afc65c5bd58ca97b614a73b55590
+    m_Address: CastleGreenUncontested
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8261a00e8fef31854ab1a2b4c613e500
+    m_Address: Extender
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 847441a13d91074c6b45a19cec9a4c2b
+    m_Address: Forest21
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 84f619bf741e54233a4c5cf28ec9558e
+    m_Address: SoulStone0
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85b30a23d8ea3b0e99320865f7b88820
+    m_Address: BattalionTokenGreen3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 85fbe1c9a4eb9d60796e4993c1e42159
+    m_Address: BattalionBlue3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87a99e0cf727667af9eadbec56009ad5
+    m_Address: DragonBlue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 87f5db5bcd4949a4e995857a3e5503dc
+    m_Address: BattalionTokenBlue2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 888176527f30fbe6a972c22d3184565c
+    m_Address: Spearman2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8e4639312de9833b9b668f634e2e9da4
+    m_Address: Swordsman1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 907b16b62921664ffbd3c6180dad13f5
+    m_Address: Grass08
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9141c457b0783821db48dfcc21d61d3b
+    m_Address: Grass14
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9616f9c639bf6f39385eb7ed23b82516
+    m_Address: GameUISkinAtlas
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 969271d5a728306b4b10fcd147ae59bd
+    m_Address: Forest04
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 96e86572659a312f3b28ac5db0dddfdd
+    m_Address: Grass20
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 997cf9cfead1f773887e349a25e362ea
+    m_Address: BattalionBlue4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9a21eabddb18dbc1490a3d9116201747
+    m_Address: BattalionGold1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b1c816ce3aed9cc0b426c705682ac54
+    m_Address: Knight2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9b87f2b373654fcc2afa1aa26eb84c3c
+    m_Address: BattalionTokenGreen7
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ccfc482dc27c627f9f8ec1fa3fdd066
+    m_Address: BattalionRed4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d1ab9fe4272daa6b88e9cce1aaebb8b
+    m_Address: Grass17
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d2a3fcfe75842c3f90d78603c16a0f4
+    m_Address: Archer0
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9d6925a01c8a8ae4688fe0550b1a312c
+    m_Address: Forest22
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e4c82543dac79c6694a3aba80ebca13
+    m_Address: BattalionTokenGreen2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9ee67951cf115f2fd8ab5fe26ca22068
+    m_Address: BattalionRed3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9fd60bf1ea0484e438493ee5572d0cd4
+    m_Address: Forest09
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a564fa6002df55889b9a96d243222776
+    m_Address: BattalionTokenGreen6
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a5bbd00e65824f36991adec11b1d9fc2
+    m_Address: MapSkinAtlas
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a798ce4b1874bd32b9099f7a42447b64
+    m_Address: Grass06
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a817c989eef208aecb210fb2d0c1c762
+    m_Address: Forest03
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a9649c8389ee74b19bf89f3d0e0dee4d
+    m_Address: CardBack
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ab0d57259df57de78bde55354a09438f
+    m_Address: BattalionTokenGold1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b014bd141f4f45164a173b57edaafd9a
+    m_Address: DragonRed
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b152b4e4d9c6d712b99a720a11d21039
+    m_Address: Grass21
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3101f53772cd911cbb9b463998d8fb6
+    m_Address: BattalionTokenGold5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4e876424538476d3990ff93502a1908
+    m_Address: Forest02
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b5a553fcde9e69f7086fb0e0b19b37e3
+    m_Address: Grass04
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b67010ab1e8eae87ca4160d8b80c6f5d
+    m_Address: CastleGoldContested
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: baccbf5bff1848a55adbaeb913c3816b
+    m_Address: BattalionGold4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bbea8bf58938fed548939e02dcd89760
+    m_Address: SkinMetadata
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Metadata
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bc20587df08e6de9788a3ba503a144ab
+    m_Address: BattalionTokenGreen1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bf1cb65734306aa34947e8cd7ab36d7c
+    m_Address: BattalionGreen1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0bd1fb5e1880e39495d802cfe710116
+    m_Address: Grass05
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c1d61efd43fa1af249f70fba1020e675
+    m_Address: BattalionGold2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c43058a2eca4a7945b2fa021db4ee8eb
+    m_Address: SoulStone2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4572052fe95d7e6dbf3c15ef381ac15
+    m_Address: Forest00
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c509c981e4e54a3d4a1607471c701e95
+    m_Address: Forest11
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c6c3fd543f2e03661ada1e058de2c744
+    m_Address: Knight3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c7026c029c3fa74a6a0a9f2c9487eb77
+    m_Address: Archer2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d0961b53bf8fe283ba94b77948d148f5
+    m_Address: BattalionTokenRed6
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d7c0333802bc9c1a29809e984ed60bea
+    m_Address: BattalionGold3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d8a01c13efd0b7c438576bb19b6d32d5
+    m_Address: BattalionTokenGreen4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d9a30def5874bd127891416d4a424e86
+    m_Address: BattalionTokenBlue7
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dab4826acbb3d98aebc93688d59c2e0b
+    m_Address: Grass15
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: db1a7db11e8fb29659824d7265e29931
+    m_Address: Forest14
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc02dedd6f9c813a5ad43dd6add0d5a1
+    m_Address: BattalionGold5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc8a63f6627b014d2867f0b6755ca15c
+    m_Address: Forest08
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: df3eb0a56e06a1b25b8b6af74c963a86
+    m_Address: BattalionTokenBlue5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e0ccd2f33c9879594a8f030fc5a62848
+    m_Address: Forest05
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e2a95f79edfb3a78caa41253c756107a
+    m_Address: BattalionBlue2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7b8e95df99de6cfeadeaeb8506adac1
+    m_Address: Forest06
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec8f7071d75209434a27d7b805111bc8
+    m_Address: Spearman4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f5fa4576b703263edbc1187e29beb86e
+    m_Address: Forest01
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6babd8d83badee4883484df229a2821
+    m_Address: Spearman3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f6cb687f60d4da531b637441cf516b88
+    m_Address: BattalionGreen5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb575640a58f1cba8ac76cf597edd134
+    m_Address: CastleGreenContested
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fbe599ce474ef26e1b20ea940e303df3
+    m_Address: BattalionGreen2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    - Preloaded
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc98374562812751a90f0618a096e672
+    m_Address: Grass16
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fdf0f2069e1fc9753a4e9ce3c96ec77d
+    m_Address: Grass03
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Default
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: 6e603ab536cf87742935abfa181b7e46, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 330a920550acd480ca78c4728255de1e, type: 2}
+    - {fileID: 11400000, guid: 023e4f0c63315b397a508b3df6692c45, type: 2}
