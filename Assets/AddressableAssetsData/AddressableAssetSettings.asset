@@ -74,7 +74,7 @@ MonoBehaviour:
       - m_Id: 0c619d44548215fabbaf9839fb563223
         m_Value: '[UnityEditor.EditorUserBuildSettings.activeBuildTarget]'
       - m_Id: 47eed89937d025be6847fe70adc0bf91
-        m_Value: 'https://raw.githubusercontent.com/DragonSoulBoardgame/DragonSoul/master/ServerData/[BuildTarget]'
+        m_Value: 'https://raw.githubusercontent.com/DragonSoulBoardgame/DragonSoul/master/Assets/ServerData/[BuildTarget]'
       - m_Id: 6da21d9db6506824aa56a7f331aea59c
         m_Value: 'Assets/ServerData/[BuildTarget]'
       - m_Id: d2a10ceb0be15f897b177744bdae05d6
